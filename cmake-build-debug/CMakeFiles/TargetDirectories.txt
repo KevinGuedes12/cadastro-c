@@ -1,0 +1,3 @@
+/home/archlinux/Documentos/C-WorkSpace/cadastro-c/cmake-build-debug/CMakeFiles/cadastro_c.dir
+/home/archlinux/Documentos/C-WorkSpace/cadastro-c/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/archlinux/Documentos/C-WorkSpace/cadastro-c/cmake-build-debug/CMakeFiles/rebuild_cache.dir

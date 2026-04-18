@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/archlinux/Documentos/C-WorkSpace/cadastro-c/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -std=gnu++20 -fdiagnostics-color=always -fmodules-ts -fmodule-mapper=CMakeFiles/cadastro_c.dir/main.cpp.o.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles/cadastro_c.dir/main.cpp.o -c /home/archlinux/Documentos/C-WorkSpace/cadastro-c/main.cpp",
+  "file": "/home/archlinux/Documentos/C-WorkSpace/cadastro-c/main.cpp",
+  "output": "/home/archlinux/Documentos/C-WorkSpace/cadastro-c/cmake-build-debug/CMakeFiles/cadastro_c.dir/main.cpp.o"
+}
+]
