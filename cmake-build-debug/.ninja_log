@@ -1,0 +1,21 @@
+# ninja log v6
+42	80	1776625955111179935	cadastro_c	b72b4b052999480e
+19	42	1776625955088180226	CMakeFiles/cadastro_c.dir/main.cpp.o	835a944a170d793e
+0	44	1776616585561101203	/home/archlinux/Documentos/C-WorkSpace/cadastro-c/cmake-build-debug/cmake_install.cmake	904b7cabdf8cf34b
+15	19	1776625955084180277	CMakeFiles/cadastro_c.dir/main.cpp.o.modmap	da1290943cbd0598
+15	19	1776625955084180277	CMakeFiles/cadastro_c.dir/CXXModules.json	da1290943cbd0598
+0	44	1776616585561101203	build.ninja	904b7cabdf8cf34b
+15	19	1776625955084180277	CMakeFiles/cadastro_c.dir/CXX.dd	da1290943cbd0598
+1	15	1776625955070180454	CMakeFiles/cadastro_c.dir/main.cpp.o.ddi	dabe7d4df47eea45
+0	13	1776626037732885896	CMakeFiles/cadastro_c.dir/main.cpp.o.ddi	dabe7d4df47eea45
+13	17	1776626037745002533	CMakeFiles/cadastro_c.dir/CXX.dd	da1290943cbd0598
+13	17	1776626037745002533	CMakeFiles/cadastro_c.dir/CXXModules.json	da1290943cbd0598
+13	17	1776626037745002533	CMakeFiles/cadastro_c.dir/main.cpp.o.modmap	da1290943cbd0598
+17	43	1776626037749364834	CMakeFiles/cadastro_c.dir/main.cpp.o	835a944a170d793e
+44	90	1776626037776002047	cadastro_c	b72b4b052999480e
+1	17	1776626173351631733	CMakeFiles/cadastro_c.dir/main.cpp.o.ddi	dabe7d4df47eea45
+17	21	1776626173367901833	CMakeFiles/cadastro_c.dir/CXX.dd	da1290943cbd0598
+17	21	1776626173367901833	CMakeFiles/cadastro_c.dir/CXXModules.json	da1290943cbd0598
+17	21	1776626173367901833	CMakeFiles/cadastro_c.dir/main.cpp.o.modmap	da1290943cbd0598
+21	48	1776626173372422607	CMakeFiles/cadastro_c.dir/main.cpp.o	835a944a170d793e
+48	89	1776626173398630841	cadastro_c	b72b4b052999480e
