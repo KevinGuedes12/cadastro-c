@@ -3,4 +3,5 @@ project(cadastro_c)
 
 set(CMAKE_CXX_STANDARD 20)
 
-add_executable(cadastro_c main.cpp)
+add_executable(cadastro_c main.cpp
+)
